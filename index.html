@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Migrationskarte</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+<body>
+
+  <h1>🌍 Migration weltweit</h1>
+
+  <div id="map"></div>
+
+  <div class="controls">
+    <label>Jahr: <span id="yearLabel">2000</span></label>
+    <input type="range" id="yearSlider" min="2000" max="2020" value="2000"/>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
